@@ -3,6 +3,9 @@
 
 ---
 
+<img width="931" height="626" alt="image" src="https://github.com/user-attachments/assets/151e678f-59ea-4567-b531-27f5205bfab6" />
+<img width="915" height="554" alt="image" src="https://github.com/user-attachments/assets/b4c29743-e028-415c-9aa3-f3fc7187be4b" />
+
 ## Overview  
 
 This experiment investigates the application of **Long Short-Term Memory (LSTM)** networks for **short-term stock price forecasting**.  
