@@ -1,0 +1,24 @@
+# Core
+numpy
+pandas
+scikit-learn
+matplotlib
+torch
+joblib
+Flask
+yfinance
+pandas_market_calendars
+holidays
+
+# Optional (for future features)
+tqdm
+requests
+plotly
+seaborn
+flask
+torch
+numpy
+pandas
+scikit-learn
+yfinance
+joblib
